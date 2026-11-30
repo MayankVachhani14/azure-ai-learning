@@ -10,3 +10,6 @@ client = OpenAI(
 )
 
 DEPLOYMENT = os.environ["DEPLOYMENT_NAME"]
+
+
+EMBED_DEPLOYMENT = os.getenv("EMBED_DEPLOYMENT", "text-embedding-3-small")
