@@ -14,7 +14,7 @@ def get_project_budget(client_name: str) -> str:
 
 def get_client_industry(client_name: str) -> str:
     industry = {"acme": "Cosmatic", "globex": "Power & Supply"}
-    return json.dump({"client": client_name, "Industry": industry.get})
+    return json.dumps({"client": client_name, "Industry": industry.get(client_name.lower(), "unknown")})
 
 
 # Name -> function, so the loop can find the right one
@@ -50,13 +50,24 @@ tools = [
             },
         },
     },
+    {
+        "type": "function",
+        "function": {
+            "name": "get_client_industry",
+            "description": "Get the industry (business sector) of a client company.",
+            "parameters": {
+                "type": "object",
+                "properties": {"client_name": {"type": "string"}},
+                "required": ["client_name"],
+            },
+        },
+    },
 ]
-
 
 # ---------- The agent loop ----------
 def run_agent(question: str, max_steps: int = 5) -> str:
     messages = [
-        {"role": "system", "content": "You are a presales assistant. Use tools for any facts about people or budgets. Never guess."},
+        {"role": "system", "content": "You are a presales assistant. Use tools for any facts about people, budgets or client industries. Never guess."},
         {"role": "user", "content": question},
     ]
 
