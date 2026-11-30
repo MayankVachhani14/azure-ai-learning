@@ -9,9 +9,7 @@ client = OpenAI(
 )
 DEPLOYMENT = os.environ["DEPLOYMENT_NAME"]
 
-message = [
-    {"role": "system", "content": "You are a helpful presales assistant. Keep answers short."}
-]
+message = [{"role": "system", "content": "You are a helpful presales assistant. Keep answers short."}]
 
 print("Chat started, Type 'Exist' to stop. \n")
 

@@ -1,0 +1,29 @@
+Job Title: React.js Developer
+Location: [Location / Hybrid / Remote]
+Employment Type: Full-Time
+
+About the Role
+
+We are looking for a skilled React.js Developer to build responsive, maintainable, and high-performance web applications. You will collaborate with designers, backend engineers, and product teams to turn UI designs into reliable user-facing features.
+
+Key Responsibilities
+
+• Build new user-facing features and reusable UI components using React.js and modern JavaScript (ES6+).
+• Translate wireframes and UI/UX designs into clean, responsive, and accessible code.
+• Integrate front-end interfaces with RESTful APIs and manage application state (e.g., Redux, Context API, or Zustand).
+• Optimize application performance, bundle size, and rendering speed across browsers and devices.
+• Debug issues, write unit/integration tests, and participate in code reviews and Agile workflows.
+
+Required Skills & Qualifications
+
+• Strong proficiency in JavaScript (ES6+), HTML5, and CSS3 (or Tailwind CSS / CSS modules).
+• Hands-on experience with React.js, functional components, hooks, routing, and state management.
+• Familiarity with RESTful APIs, JSON, and authentication flows (such as JWT).
+• Experience with Git version control and modern build/tooling (e.g., Vite, Webpack, npm/yarn).
+• Good understanding of responsive design and cross-browser compatibility.
+
+Good to Have
+
+• Experience with TypeScript.
+• Familiarity with Next.js, server-side rendering, or testing libraries (e.g., Jest, React Testing Library).
+• Basic understanding of backend technologies (e.g., Node.js) or CI/CD pipelines.
