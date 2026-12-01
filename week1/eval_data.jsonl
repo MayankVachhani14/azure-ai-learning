@@ -1,0 +1,10 @@
+{"query": "How many paid leaves do I get in a year?", "ground_truth": "18 paid leaves per year."}
+{"query": "Can I carry forward unused leaves?", "ground_truth": "Yes, up to 10 days can be carried forward."}
+{"query": "How many days can I work from home?", "ground_truth": "2 days a week, with manager approval."}
+{"query": "When is salary credited?", "ground_truth": "On the last working day of the month."}
+{"query": "Does health insurance cover my children?", "ground_truth": "Yes, it covers spouse and children."}
+{"query": "How often are laptops replaced?", "ground_truth": "Every 3 years."}
+{"query": "What time is lunch served?", "ground_truth": "From 1 pm to 2:30 pm."}
+{"query": "Where is the office?", "ground_truth": "Near Sindhu Bhavan Road, Ahmedabad."}
+{"query": "Who is the CEO of the company?", "ground_truth": "I don't know based on the policy."}
+{"query": "Is there a gym in the office?", "ground_truth": "I don't know based on the policy."}
