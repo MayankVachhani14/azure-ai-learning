@@ -1,0 +1,20 @@
+{"query": "How many paid leaves do I get in a year?", "ground_truth": "18 paid leaves per calendar year."}
+{"query": "Can I carry forward my unused leaves?", "ground_truth": "Yes, up to 10 days; extra days lapse on 31 December."}
+{"query": "When do I need a medical certificate for sick leave?", "ground_truth": "For sick leave longer than 2 consecutive days."}
+{"query": "How many days a week can I work from home?", "ground_truth": "Up to 2 days a week with manager approval."}
+{"query": "What are the core office hours?", "ground_truth": "10:30 am to 6:30 pm, Monday to Friday."}
+{"query": "When is salary credited?", "ground_truth": "On the last working day of each month."}
+{"query": "Does health insurance cover my children?", "ground_truth": "Yes, up to two children, plus spouse; cover of 5 lakh rupees per year."}
+{"query": "What is my yearly learning budget?", "ground_truth": "20,000 rupees per year, approved by the manager."}
+{"query": "What is the notice period after confirmation?", "ground_truth": "60 days."}
+{"query": "Who is the CEO of the company?", "ground_truth": "I don't know based on the policy."}
+{"query": "Is there a gym in the office?", "ground_truth": "I don't know based on the policy."}
+{"query": "Can I bring my pet dog to the office?", "ground_truth": "I don't know based on the policy."}
+
+{"query": "Can I work from home 3 days a week?", "ground_truth": "No. Work from home is allowed up to 2 days a week, with manager approval."}
+{"query": "How many leaves do I get in total including sick leave?", "ground_truth": "24 in total: 18 paid leaves and 6 sick leaves per year."}
+{"query": "If I have 15 unused leaves at year end, how many can I carry forward?", "ground_truth": "10 days; the other 5 lapse on 31 December."}
+{"query": "What is the notice period during probation?", "ground_truth": "15 days."}
+{"query": "Does health insurance cover my parents?", "ground_truth": "The policy covers the employee, spouse and up to two children; parents are not mentioned, so I don't know based on the policy."}
+{"query": "What is the maternity leave policy?", "ground_truth": "I don't know based on the policy."}
+{"query": "Is Diwali a paid holiday?", "ground_truth": "I don't know based on the policy."}
