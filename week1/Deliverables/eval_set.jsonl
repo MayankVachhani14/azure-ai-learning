@@ -10,7 +10,6 @@
 {"query": "Who is the CEO of the company?", "ground_truth": "I don't know based on the policy."}
 {"query": "Is there a gym in the office?", "ground_truth": "I don't know based on the policy."}
 {"query": "Can I bring my pet dog to the office?", "ground_truth": "I don't know based on the policy."}
-
 {"query": "Can I work from home 3 days a week?", "ground_truth": "No. Work from home is allowed up to 2 days a week, with manager approval."}
 {"query": "How many leaves do I get in total including sick leave?", "ground_truth": "24 in total: 18 paid leaves and 6 sick leaves per year."}
 {"query": "If I have 15 unused leaves at year end, how many can I carry forward?", "ground_truth": "10 days; the other 5 lapse on 31 December."}
